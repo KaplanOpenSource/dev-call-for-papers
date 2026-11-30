@@ -9,12 +9,21 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 ## 2027
 | Conference | Dates | Location | Type | CFP deadline |
 | --- | --- | --- | --- | --- |
-| Black Hat Asia | March 2nd - 3rd | Singapore | In-Person | [October 20th, 2026](https://blackhat.com/call-for-papers.html) |
 | KubeCon + CloudNativeCon Europe | March 15th - 18th | Barcelona, Spain | In-Person | [October 11th, 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/) |
 | FOSDEM 2027 | January 30th - 31st | Brussels, Belgium | In-Person | [November 16th, 2026](https://fosdem.org/2027/news/call-for-main-track/) |
+| [FOSSapalooza](https://fossapalooza.eu/) | January 29th | Brussels, Belgium | In-Person | [November 30th, 2026](https://fossapalooza.eu/) |
+| [ContainerDays London](https://www.containerdays.io/containerdays-london-2027/) | February 10th - 11th | London, United Kingdom | In-Person | [December 1st, 2026](https://sessionize.com/london-containerdays-and-ai-context-2027/) |
+| [ContainerDays Warsaw](https://www.containerdays.io/containerdays-warsaw-2027/) | February 23rd - 24th | Warsaw, Poland | In-Person | [December 15th, 2026](https://sessionize.com/containerdays-ai-context-warsaw-2027/) |
 | DevOpsDays Zurich | April 14th - 15th | Zurich, Switzerland | In-Person | [December 31st, 2026](https://devopsdays.org/speaking/) |
+| [OWASP Global AppSec EU](https://owasp.org/events/) | June 21st - 25th | Vienna, Austria | In-Person | [January 29th, 2027](https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/) |
+| [OW2con](https://www.ow2con.org/) | May 25th | Paris, France | In-Person | [January 31st, 2027](https://pretalx.ow2.org/) |
 | DevOpsDays Geneva | May 25th - 26th | Geneva, Switzerland | In-Person | [February 7th, 2027](https://devopsdays.org/events/2027-geneva/propose) |
-| Black Hat USA | July 31st - August 5th | Las Vegas, United States | In-Person | [TBD](https://blackhat.com/call-for-papers.html) |
+| [Berlin Buzzwords](https://berlinbuzzwords.de/) | June 14th | Berlin, Germany | Hybrid | [February 21st, 2027](https://program.berlinbuzzwords.de/) |
+| [Devworld Conference](https://devworldconference.com/) | June 3rd - 4th | Amsterdam, The Netherlands | In-Person | [February 28th, 2027](https://devworldconference.com/) |
+| [OffensiveCon](https://offensivecon.org/) | May 21st | Berlin, Germany | In-Person | [March 1st, 2027](https://offensivecon.org/cfp.html) |
+| [FOSS Backstage](https://foss-backstage.de/) | March 2nd - 3rd | Berlin, Germany | Hybrid | [TBD](https://foss-backstage.de/) |
+| [ContainerDays](https://www.containerdays.io/) | September 1st - 2nd | Hamburg, Germany | In-Person | [TBD](https://www.containerdays.io/) |
+| [Open Source Summit Europe](https://events.linuxfoundation.org/open-source-summit-europe-2027/) | September 20th - 22nd | Glasgow, United Kingdom | In-Person | [TBD](https://events.linuxfoundation.org/open-source-summit-europe-2027/) |
 
 ## 2023
 | Conference | Dates | Location | Type | CFP dealine  |
