@@ -21,7 +21,7 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 | [Cloud Native Days France](https://www.cloudnativedays.fr/) | June 3rd | Paris, France | In-Person | [January 21st, 2027](https://www.cloudnativedays.fr/) |
 | [OWASP Global AppSec EU](https://owasp.org/events/) | June 21st - 25th | Vienna, Austria | In-Person | [January 29th, 2027](https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/) |
 | [OW2con](https://www.ow2con.org/view/2027/) | May 25th - 26th | Paris, France | In-Person | [January 31st, 2027](https://pretalx.com/ow2con-2027/cfp) |
-| DevOpsDays Geneva | May 25th - 26th | Geneva, Switzerland | In-Person | [February 7th, 2027](https://devopsdays.org/events/2027-geneva/propose) |
+| [DevOpsDays Geneva](https://devopsdays.org/events/2027-geneva/welcome/) | May 25th - 26th | Geneva, Switzerland | In-Person | [February 7th, 2027](https://devopsdays.org/events/2027-geneva/propose) |
 | [ContainerDays Warsaw](https://www.containerdays.io/containerdays-warsaw-2027/) | June 10th | Warsaw, Poland | In-Person | [February 15th, 2027](https://sessionize.com/containerdays-ai-context-warsaw-2027/) |
 | [Cloud Native Days Romania](https://www.cloudnativedays.ro/) | May 24th - 25th | Bucharest, Romania | In-Person | [February 15th, 2027](https://sessionize.com/cloud-native-days-romania-2027) |
 | [Berlin Buzzwords](https://2027.berlinbuzzwords.de/) | June 13th - 15th | Berlin, Germany | Hybrid | [February 21st, 2027](https://program.berlinbuzzwords.de/) |
