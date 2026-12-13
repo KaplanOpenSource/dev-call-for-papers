@@ -9,12 +9,12 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 ## 2027
 | Conference | Dates | Location | Type | CFP deadline |
 | --- | --- | --- | --- | --- |
-| KubeCon + CloudNativeCon Europe | March 15th - 18th | Barcelona, Spain | In-Person | [October 11th, 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/) |
-| [FOSS Backstage](https://foss-backstage.de/) | March 2nd - 3rd | Berlin, Germany | Hybrid | [November 10th, 2026](https://program.foss-backstage.de/fossback27/cfp) |
-| FOSDEM 2027 | January 30th - 31st | Brussels, Belgium | In-Person | [November 16th, 2026](https://fosdem.org/2027/news/call-for-main-track/) |
-| [FOSSapalooza](https://fossapalooza.eu/) | January 29th | Brussels, Belgium | In-Person | [November 30th, 2026](https://fossapalooza.eu/) |
-| [ContainerDays London](https://www.containerdays.io/containerdays-london-2027/) | February 10th - 11th | London, United Kingdom | In-Person | [December 1st, 2026](https://sessionize.com/london-containerdays-and-ai-context-2027/) |
-| [DevSum](https://www.devsum.se/) | May 27th - 28th | Stockholm, Sweden | In-Person | [December 8th, 2026](https://sessionize.com/devsum-2027/) |
+| KubeCon + CloudNativeCon Europe | March 15th - 18th | Barcelona, Spain | In-Person | [~~October 11th, 2026~~](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/) |
+| [FOSS Backstage](https://foss-backstage.de/) | March 2nd - 3rd | Berlin, Germany | Hybrid | [~~November 10th, 2026~~](https://program.foss-backstage.de/fossback27/cfp) |
+| FOSDEM 2027 | January 30th - 31st | Brussels, Belgium | In-Person | [~~November 16th, 2026~~](https://fosdem.org/2027/news/call-for-main-track/) |
+| [FOSSapalooza](https://fossapalooza.eu/) | January 29th | Brussels, Belgium | In-Person | [~~November 30th, 2026~~](https://fossapalooza.eu/) |
+| [ContainerDays London](https://www.containerdays.io/containerdays-london-2027/) | February 10th - 11th | London, United Kingdom | In-Person | [~~December 1st, 2026~~](https://sessionize.com/london-containerdays-and-ai-context-2027/) |
+| [DevSum](https://www.devsum.se/) | May 27th - 28th | Stockholm, Sweden | In-Person | [~~December 8th, 2026~~](https://sessionize.com/devsum-2027/) |
 | [DevOpsDays Zurich](https://www.devopsdays.ch/) | April 14th - 15th | Winterthur, Switzerland | In-Person | [December 31st, 2026](https://sessionize.com/devopsdays-zurich-2027/) |
 | [OpenSearchCon Europe](https://events.linuxfoundation.org/opensearchcon-europe/) | April 7th - 8th | Berlin, Germany | In-Person | [January 4th, 2027](https://sessionize.com/opensearchcon-europe-2027/) |
 | [OpenShellCon](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/) | March 15th | Barcelona, Spain | In-Person | [January 4th, 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cfp-colocated-events/) |
