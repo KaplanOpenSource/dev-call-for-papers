@@ -17,6 +17,7 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 | [DevSum](https://www.devsum.se/) | May 27th - 28th | Stockholm, Sweden | In-Person | [December 8th, 2026](https://sessionize.com/devsum-2027/) |
 | [DevOpsDays Zurich](https://www.devopsdays.ch/) | April 14th - 15th | Winterthur, Switzerland | In-Person | [December 31st, 2026](https://sessionize.com/devopsdays-zurich-2027/) |
 | [OpenSearchCon Europe](https://events.linuxfoundation.org/opensearchcon-europe/) | April 7th - 8th | Berlin, Germany | In-Person | [January 4th, 2027](https://sessionize.com/opensearchcon-europe-2027/) |
+| [OpenShellCon](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/) | March 15th | Barcelona, Spain | In-Person | [January 4th, 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cfp-colocated-events/) |
 | [OWASP Global AppSec EU](https://owasp.org/events/) | June 21st - 25th | Vienna, Austria | In-Person | [January 29th, 2027](https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/) |
 | [OW2con](https://www.ow2con.org/view/2027/) | May 25th - 26th | Paris, France | In-Person | [January 31st, 2027](https://pretalx.com/ow2con-2027/cfp) |
 | DevOpsDays Geneva | May 25th - 26th | Geneva, Switzerland | In-Person | [February 7th, 2027](https://devopsdays.org/events/2027-geneva/propose) |
