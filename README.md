@@ -14,11 +14,11 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 | FOSDEM 2027 | January 30th - 31st | Brussels, Belgium | In-Person | [November 16th, 2026](https://fosdem.org/2027/news/call-for-main-track/) |
 | [FOSSapalooza](https://fossapalooza.eu/) | January 29th | Brussels, Belgium | In-Person | [November 30th, 2026](https://fossapalooza.eu/) |
 | [ContainerDays London](https://www.containerdays.io/containerdays-london-2027/) | February 10th - 11th | London, United Kingdom | In-Person | [December 1st, 2026](https://sessionize.com/london-containerdays-and-ai-context-2027/) |
-| [ContainerDays Warsaw](https://www.containerdays.io/containerdays-warsaw-2027/) | February 23rd - 24th | Warsaw, Poland | In-Person | [December 15th, 2026](https://sessionize.com/containerdays-ai-context-warsaw-2027/) |
 | DevOpsDays Zurich | April 14th - 15th | Zurich, Switzerland | In-Person | [December 31st, 2026](https://devopsdays.org/speaking/) |
 | [OWASP Global AppSec EU](https://owasp.org/events/) | June 21st - 25th | Vienna, Austria | In-Person | [January 29th, 2027](https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/) |
 | [OW2con](https://www.ow2con.org/view/2027/) | May 25th - 26th | Paris, France | In-Person | [January 31st, 2027](https://pretalx.com/ow2con-2027/cfp) |
 | DevOpsDays Geneva | May 25th - 26th | Geneva, Switzerland | In-Person | [February 7th, 2027](https://devopsdays.org/events/2027-geneva/propose) |
+| [ContainerDays Warsaw](https://www.containerdays.io/containerdays-warsaw-2027/) | June 10th | Warsaw, Poland | In-Person | [February 15th, 2027](https://sessionize.com/containerdays-ai-context-warsaw-2027/) |
 | [Berlin Buzzwords](https://2027.berlinbuzzwords.de/) | June 13th - 15th | Berlin, Germany | Hybrid | [February 21st, 2027](https://program.berlinbuzzwords.de/) |
 | [Devworld Conference](https://devworldconference.com/) | June 3rd - 4th | Amsterdam, The Netherlands | In-Person | [February 28th, 2027](https://devworldconference.com/) |
 | [OffensiveCon](https://www.offensivecon.org/) | May 21st - 22nd | Berlin, Germany | In-Person | [March 1st, 2027](https://cfp.offensivecon.org/offensivecon27/cfp) |
