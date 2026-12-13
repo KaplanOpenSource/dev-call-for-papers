@@ -27,6 +27,7 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 | [Berlin Buzzwords](https://2027.berlinbuzzwords.de/) | June 13th - 15th | Berlin, Germany | Hybrid | [February 21st, 2027](https://program.berlinbuzzwords.de/) |
 | [Devworld Conference](https://devworldconference.com/) | June 3rd - 4th | Amsterdam, The Netherlands | In-Person | [February 28th, 2027](https://devworldconference.com/) |
 | [OffensiveCon](https://www.offensivecon.org/) | May 21st - 22nd | Berlin, Germany | In-Person | [March 1st, 2027](https://cfp.offensivecon.org/offensivecon27/cfp) |
+| [Cloud Native Zurich](https://cloudnativezurich.ch/) | June 10th | Zurich, Switzerland | In-Person | [March 31st, 2027](https://sessionize.com/cloud-native-zurich-2027/) |
 | [ContainerDays](https://www.containerdays.io/) | September 1st - 2nd | Hamburg, Germany | In-Person | [TBD](https://www.containerdays.io/) |
 | [Open Source Summit Europe](https://events.linuxfoundation.org/open-source-summit-europe-2027/) | September 20th - 22nd | Glasgow, United Kingdom | In-Person | [TBD](https://events.linuxfoundation.org/open-source-summit-europe-2027/) |
 
