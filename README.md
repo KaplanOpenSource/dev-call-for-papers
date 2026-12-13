@@ -30,6 +30,7 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 | [Cloud Native Zurich](https://cloudnativezurich.ch/) | June 10th | Zurich, Switzerland | In-Person | [March 31st, 2027](https://sessionize.com/cloud-native-zurich-2027/) |
 | [ContainerDays](https://www.containerdays.io/) | September 1st - 2nd | Hamburg, Germany | In-Person | [TBD](https://www.containerdays.io/) |
 | [Open Source Summit Europe](https://events.linuxfoundation.org/open-source-summit-europe-2027/) | September 20th - 22nd | Glasgow, United Kingdom | In-Person | [TBD](https://events.linuxfoundation.org/open-source-summit-europe-2027/) |
+| DevOpsDays Tel Aviv | TBD | Tel Aviv, Israel | In-Person | TBD |
 
 ## 2023
 | Conference | Dates | Location | Type | CFP dealine  |
