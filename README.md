@@ -14,6 +14,7 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 | FOSDEM 2027 | January 30th - 31st | Brussels, Belgium | In-Person | [November 16th, 2026](https://fosdem.org/2027/news/call-for-main-track/) |
 | [FOSSapalooza](https://fossapalooza.eu/) | January 29th | Brussels, Belgium | In-Person | [November 30th, 2026](https://fossapalooza.eu/) |
 | [ContainerDays London](https://www.containerdays.io/containerdays-london-2027/) | February 10th - 11th | London, United Kingdom | In-Person | [December 1st, 2026](https://sessionize.com/london-containerdays-and-ai-context-2027/) |
+| [DevSum](https://www.devsum.se/) | May 27th - 28th | Stockholm, Sweden | In-Person | [December 8th, 2026](https://sessionize.com/devsum-2027/) |
 | [DevOpsDays Zurich](https://www.devopsdays.ch/) | April 14th - 15th | Winterthur, Switzerland | In-Person | [December 31st, 2026](https://sessionize.com/devopsdays-zurich-2027/) |
 | [OWASP Global AppSec EU](https://owasp.org/events/) | June 21st - 25th | Vienna, Austria | In-Person | [January 29th, 2027](https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/) |
 | [OW2con](https://www.ow2con.org/view/2027/) | May 25th - 26th | Paris, France | In-Person | [January 31st, 2027](https://pretalx.com/ow2con-2027/cfp) |
