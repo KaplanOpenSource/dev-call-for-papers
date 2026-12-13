@@ -10,6 +10,7 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 | Conference | Dates | Location | Type | CFP deadline |
 | --- | --- | --- | --- | --- |
 | KubeCon + CloudNativeCon Europe | March 15th - 18th | Barcelona, Spain | In-Person | [~~October 11th, 2026~~](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/) |
+| [Open Source SecurityCon](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-source-securitycon/) | March 15th | Barcelona, Spain | In-Person | [~~October 18th, 2026~~](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cfp-colocated-events/) |
 | [FOSS Backstage](https://foss-backstage.de/) | March 2nd - 3rd | Berlin, Germany | Hybrid | [~~November 10th, 2026~~](https://program.foss-backstage.de/fossback27/cfp) |
 | FOSDEM 2027 | January 30th - 31st | Brussels, Belgium | In-Person | [~~November 16th, 2026~~](https://fosdem.org/2027/news/call-for-main-track/) |
 | [FOSSapalooza](https://fossapalooza.eu/) | January 29th | Brussels, Belgium | In-Person | [~~November 30th, 2026~~](https://fossapalooza.eu/) |
