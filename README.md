@@ -25,7 +25,7 @@ Notice the conferences are sorted by the CFP deadline, not by conference actual 
 | [DevOpsDays Geneva](https://devopsdays.org/events/2027-geneva/welcome/) | May 25th - 26th | Geneva, Switzerland | In-Person | [February 7th, 2027](https://devopsdays.org/events/2027-geneva/propose) |
 | [ContainerDays Warsaw](https://www.containerdays.io/containerdays-warsaw-2027/) | June 10th | Warsaw, Poland | In-Person | [February 15th, 2027](https://sessionize.com/containerdays-ai-context-warsaw-2027/) |
 | [Cloud Native Days Romania](https://www.cloudnativedays.ro/) | May 24th - 25th | Bucharest, Romania | In-Person | [February 15th, 2027](https://sessionize.com/cloud-native-days-romania-2027) |
-| [Berlin Buzzwords](https://2027.berlinbuzzwords.de/) | June 13th - 15th | Berlin, Germany | Hybrid | [February 21st, 2027](https://program.berlinbuzzwords.de/) |
+| [Berlin Buzzwords](https://2027.berlinbuzzwords.de/) | June 13th - 15th | Berlin, Germany | Hybrid | [February 21st, 2027](https://program.berlinbuzzwords.de/bbuzz27/cfp) |
 | [Devworld Conference](https://devworldconference.com/) | June 3rd - 4th | Amsterdam, The Netherlands | In-Person | [February 28th, 2027](https://devworldconference.com/) |
 | [OffensiveCon](https://www.offensivecon.org/) | May 21st - 22nd | Berlin, Germany | In-Person | [March 1st, 2027](https://cfp.offensivecon.org/offensivecon27/cfp) |
 | [Cloud Native Zurich](https://cloudnativezurich.ch/) | June 10th | Zurich, Switzerland | In-Person | [March 31st, 2027](https://sessionize.com/cloud-native-zurich-2027/) |
